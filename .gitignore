@@ -15,6 +15,7 @@ Thumbs.db
 .vscode/
 .idea/
 *.iml
+.claude
 
 # Environment / secrets
 .env
@@ -27,6 +28,7 @@ Thumbs.db
 ## Build generated
 build/
 DerivedData/
+*.app
 
 ## Various settings
 *.pbxuser
@@ -59,6 +61,14 @@ xcuserdata/
 .build/
 .swiftpm/
 Package.resolved
+
+# ---------------------------------------------------------------------
+# Python (original prototype: speed_read.py)
+# ---------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
 
 # ---------------------------------------------------------------------
 # CocoaPods (uncomment if you use it)
